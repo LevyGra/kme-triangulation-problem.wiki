@@ -3,7 +3,7 @@
 ## The Problem
 Given *n* numbers, split *k* ways(evenly),
 is there a way to triangulate the graph of *n* vertices in *k* rows without overlap?
-![Original Problem From Whiteboard](Images/OriginalProblemFromBoard.jpg)
+<img src="Images/OriginalProblemFromBoard.jpg" alt="Original Problem From Board" width=500/>
 
 ## The Questions to Answer
 1. [What is the sequence of numbers for (*n*, *k*)?](#)
