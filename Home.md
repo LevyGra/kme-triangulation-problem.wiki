@@ -1,4 +1,4 @@
-# Welcome to the KMETriangulationProblem wiki!
+# Welcome to the kme-triangulation-problem wiki!
 
 ## The Problem
 The problem we were given in our Kappa Mu Epsilon 10.10.2022 meeting was:
