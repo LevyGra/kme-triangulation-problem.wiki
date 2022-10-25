@@ -3,7 +3,7 @@
 ## The Problem
 The problem we were given in our Kappa Mu Epsilon 10.10.2022 meeting was:
 Given *n* numbers, if they are split in *k* ways, can we answer the questions below? The questions below were developed from the initial problem we were given:
-is there a way to triangulate the graph of *n* verticies in *k* rows without overlap?
+is there a way to triangulate the graph of *n* vertices in *k* rows without overlap?
 
 ## The Questions to Answer
 1. [What is the sequence of numbers for (*n*, *k*)?](#)
@@ -18,9 +18,9 @@ is there a way to triangulate the graph of *n* verticies in *k* rows without ove
 
 ## Background Information and Constraints
 ### Constraints
- - *n* must be a positive, whole interger.
- - *k* must be a positive, whole interger that is a divisor of *n*. *k* also can't be equal to 1 or to *n* since that would develop a graph that is a single row or column and cannot therefore be triangulated.
- - When referring to a graph, we are talking about a finite rectilinear lattice with a *n* verticies and *k* rows with an n/k verticies in each row.
+ - *n* must be a positive, whole integer.
+ - *k* must be a positive, whole integer that is a divisor of *n*. *k* also can't be equal to 1 or to *n* since that would develop a graph that is a single row or column and cannot, therefore, be triangulated.
+ - When referring to a graph, we are talking about a finite rectilinear lattice with *n* vertices and *k* rows with n/k vertices in each row.
     - The way we number our graphs is by starting with 1 in the top-left corner and continuing horizontally across the graph and looping into the next row starting with (the start of the previous row + *k*).
 
 ### Background
