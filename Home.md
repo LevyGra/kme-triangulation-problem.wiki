@@ -1,9 +1,9 @@
 # Welcome to the KMETriangulationProblem wiki!
 
 ## The Problem
-Given *n* numbers, split *k* ways(evenly),
-is there a way to triangulate the graph of *n* vertices in *k* rows without overlap?
-<img src="Images/OriginalProblemFromBoard.jpg" alt="Original Problem From Board" width="500"/>
+The problem we were given in our Kappa Mu Epsilon 10.10.2022 meeting was:
+Given *n* numbers, if they are split in *k* ways, can we answer the questions below? The questions below were developed from the initial problem we were given:
+is there a way to triangulate the graph of *n* verticies in *k* rows without overlap?
 
 ## The Questions to Answer
 1. [What is the sequence of numbers for (*n*, *k*)?](#)
@@ -15,3 +15,14 @@ is there a way to triangulate the graph of *n* vertices in *k* rows without over
 7. [How much of a role does symmetry play?](#)
 8. [Do symmetric graphs have symmetric sequences?](#)
 9. [How unique are the sequences up to isomorphic?](#)
+
+## Background Information and Constraints
+### Constraints
+ - *n* must be a positive, whole interger.
+ - *k* must be a positive, whole interger that is a divisor of *n*. *k* also can't be equal to 1 or to *n* since that would develop a graph that is a single row or column and cannot therefore be triangulated.
+ - When referring to a graph, we are talking about a finite rectilinear lattice with a *n* verticies and *k* rows with an n/k verticies in each row.
+    - The way we number our graphs is by starting with 1 in the top-left corner and continuing horizontally across the graph and looping into the next row starting with (the start of the previous row + *k*).
+
+### Background
+- When originally learning about the problem, one of our first reference points to starting this graph traversal was [the traveling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem) that is talked about in computer science courses as a way of finding a solution to a [np-hard problem](https://en.wikipedia.org/wiki/NP-hardness) in different approaches to developing an algorithm to solve the problem. 
+- After some discussion with other Drury professors, Dr. Barker mentioned that an [Eulerian path](https://en.wikipedia.org/wiki/Eulerian_path) is the thing we are trying to come up with in traversing the graphs.
