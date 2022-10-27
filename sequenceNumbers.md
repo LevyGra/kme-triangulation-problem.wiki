@@ -7,7 +7,7 @@ For example the graph for *n* = 4 and *k* = 2 is:
 <p align="center">
     <img src="Images/undirected_4.2.jpg" alt="Undirected graph for n=4 and k=2" width=150/>
 </p>
-In order to generate a sequence where we only touch each edge once, we need first to design a way to navigate between each vertex. We can denote that order by assigning a direction each edge move in, which creates a directed graph. The directed graph for *n* = 4 and *k* = 2:
+In order to generate a sequence where we only touch each edge once, we need first to design a way to navigate between each vertex. We can denote that order by assigning a direction each edge move in, which creates a directed [graph][1]. The directed [graph][1] for *n* = 4 and *k* = 2:
 <p align="center">
     <img src="Images/directed_4.2.jpg" alt="Directed graph for n=4 and k=2" width=150>
 </p>
@@ -21,3 +21,5 @@ For the graph where *n* = 4 and *k* = 2, there are two possible sequences we can
 ## Definitions
 ### Graph Definition
 - When we refer to a graph, we are talking about a finite rectilinear lattice where each square in the graph is bisected into two triangles with a line that goes from the bottom-right corner to the top-left corner of the square.
+
+[1]: #graph-definition
