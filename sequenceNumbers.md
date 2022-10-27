@@ -17,6 +17,7 @@ Now, we can follow the arrows and traverse the graph to get to the sequence we a
 
 For the graph where *n* = 4 and *k* = 2, there are two possible sequences we can generate: {1, 3, 4, 1, 2, 4} and {1, 2, 4, 1, 3, 4}. 
 
+---
 ## Definitions
 ### Graph Definition
 - When we refer to a graph, we are talking about a finite rectilinear lattice where each square in the graph is bisected into two triangles with a line that goes from the bottom-right corner to the top-left corner of the square.
