@@ -6,7 +6,7 @@ Given *n* numbers, if they are split in *k* ways, can we answer the questions be
 is there a way to triangulate the graph of *n* vertices in *k* rows without overlap?
 
 ## The Questions to Answer
-1. [What is the sequence of numbers for (*n*, *k*)?](#)
+1. [What is the sequence of numbers for (*n*, *k*)?](https://github.com/LevyGra/kme-triangulation-problem/wiki/sequenceNumbers)
 2. [Is there a different sequence that can be generated?](#)
 3. [Can we develop a sequence of the lengths of sequences?](#)
 4. [Is the use of adjacency matrices better?](#)
