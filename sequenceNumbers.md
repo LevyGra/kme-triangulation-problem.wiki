@@ -17,6 +17,15 @@ Now, we can follow the arrows and traverse the graph to get to the sequence we a
 
 For the graph where *n* = 4 and *k* = 2, there are two possible sequences we can generate: {1, 3, 4, 1, 2, 4} and {1, 2, 4, 1, 3, 4}. 
 
+A layman's approach to the down algorithm is:
+1. Go down till you reach the bottom of the graph.
+2. Move across a column.
+3. Move back a column and a row.
+4. Repeat steps 2 and 3 until you return to the start of the graph.
+5. Move across a column. This is your new starting point.
+6. Progress down the column till you get down to the bottom of the graph.
+7. Repeat all previous steps until the last vertex in the graph (the *n*th vertex) has been seen twice.
+
 ---
 ## Definitions
 ### Graph Definition
