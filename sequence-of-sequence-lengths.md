@@ -51,11 +51,11 @@ This is great but now that we have a closed form for this type of sequence it is
 
 So let's test the closed-form using a column value of 38 and let's find the 5th value of the sequence, so where *k* = 38 and *n* = 5. 
 
-a<sub>n</sub> = a<sub>1</sub> + (*w* * (n - 1)) and *w* = *k* + ((*k* - 1) * 2) for all n. 
-So,
-*w* = 38 + ((38 - 1) * 2) = 112
-and 
-a<sub>1</sub> = 38. 
+a<sub>n</sub> = a<sub>1</sub> + (*w* * (n - 1)) and *w* = *k* + ((*k* - 1) * 2) for all n.   
+So,  
+*w* = 38 + ((38 - 1) * 2) = 112  
+and  
+a<sub>1</sub> = 38.  
 Therefore, the fifth value in the sequence, a<sub>5</sub> = 38 + (112 * (5 - 1)) = 486. Which, as observed above, is the correct value for the sequence generated using *k* = 38. 
 
 
