@@ -1,4 +1,4 @@
-# Sequence of sequence lengths for column value (*k*)
+# Sequence of Sequence Lengths for column value (*k*)
 
 ## General Idea
 
