@@ -4,7 +4,7 @@
 
 Given a constant row value (*k*) we can develop a sequence of every possible sequence length for the given k.
 
-For example if we want to generate the sequence of sequence lengths where every sequence has an y dimension of 3, then we would say k = 3. Then begin calculating the length of sequences with dimensions 1x3, 2x3, 3x3, ... px3. Thus the resulting sequence would be the sequence of lengths for every dimension layout with three rows up to p columns. 
+For example if we want to generate the sequence of sequence lengths where every sequence has an y dimension of 3, then we would say k = 3. Then begin calculating the length of sequences with dimensions 1x3, 2x3, 3x3, ... px3. Thus the resulting sequence would be the sequence of lengths for every dimension layout with three rows up to *p* columns. 
 
 The goal now is to find a closed form of the sequences generated using this method, based on the k value of the sequence. 
 
