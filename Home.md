@@ -8,7 +8,7 @@ is there a way to triangulate the graph of *n* vertices in *k* rows without over
 ## The Questions to Answer
 1. [What is the sequence of numbers for (*n*, *k*)?](https://github.com/LevyGra/kme-triangulation-problem/wiki/sequenceNumbers)
 2. [Is there a different sequence that can be generated?](#)
-3. [Can we develop a sequence of the lengths of sequences?](https://github.com/LevyGra/kme-triangulation-problem/wiki/sequence-of-sequence-lengths)
+3. [Can we develop a sequence of the lengths of sequences?](https://github.com/LevyGra/kme-triangulation-problem/wiki/sequenceOfSequenceLengths)
 4. [Is the use of adjacency matrices better?](#)
 5. [What is the formal "operation" of "pathing"?](#)
 6. [Is pathing associative?](#)
