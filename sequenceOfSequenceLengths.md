@@ -20,7 +20,7 @@ First we looked at the sequences up to *p* = 5 generated for *k* = 1 to *k* = 5.
 
 Each k value has a unique adder that is added to the n-1 value to get the n value of the sequence. For example to get the 3rd value of the sequence for *k* = 2 we must add its unique adder, 4, to the 2nd value in the sequence. 
 
-The unique adders (*w*) are as follows for each k value:
+The unique adders (*w*) are as follows for each k value:  
 *k* = 1, *w* = 1, or *k* + 0  
 *k* = 2, *w* = 4, or *k* + 2  
 *k* = 3, *w* = 7, or *k* + 4  
