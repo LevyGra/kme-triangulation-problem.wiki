@@ -18,6 +18,7 @@ Now, we can follow the arrows and traverse the graph to get to the sequence we a
 For the graph where *n* = 4 and *k* = 2, there are two possible sequences we can generate: {1, 3, 4, 1, 2, 4} and {1, 2, 4, 1, 3, 4}. 
 
 A layman's approach to the down algorithm is:
+
 1. Go down till you reach the bottom of the graph.
 2. Move across a column.
 3. Move back a column and a row.
@@ -25,6 +26,20 @@ A layman's approach to the down algorithm is:
 5. Move across a column. This is your new starting point.
 6. Progress down the column till you get down to the bottom of the graph.
 7. Repeat all previous steps until the last vertex in the graph (the *n*th vertex) has been seen twice.
+
+If anyone would like to look at how the down algorithm was coded, check this [page](#).
+
+A l.ayman's approach to the across algorithm is:
+
+1. Go across till you reach the right side of the graph.
+2. Move down one column.
+3. Move back a row and a column.
+4. Repeat steps 2 and 3 until you return to the start of the graph.
+5. Move down a row. This is your new starting point.
+6. Progress across the row till you get to the right side of the graph.
+7. Repeat all previous steps until the last vertex in the graph (th *n*th vertex) has been seen twice.
+
+If anyone would like to look at how the across algorithm was coded, check this [page](#).
 
 ---
 ## Definitions
